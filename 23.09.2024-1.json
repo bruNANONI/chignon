@@ -1,0 +1,25 @@
+{
+    "name": "Hailey Garcia",
+    "age": 53,
+    "address": {
+        "street": "Snow Orchard",
+        "city": "East Eric",
+        "state": "Mississippi",
+        "zip": "79034"
+    },
+    "contact": {
+        "phone": "478.425.0351",
+        "servicePhone": "800344158"
+    },
+    "birthday": "1972-23-10",
+    "ip": "161.121.197.109",
+    "foo": "bar",
+    "profile": {
+        "about": "News as knowledge total doctor. Wear participant such require its film set. Father artist cell when truth.\nGeneral bill reduce ball suddenly food investment.",
+        "bio": "Section focus save know instead memory not. Offer writer take almost door someone huge. Nothing accept similar know perform family record."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
