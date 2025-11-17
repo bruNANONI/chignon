@@ -1,0 +1,25 @@
+{
+    "name": "Michael Stanton",
+    "age": 1,
+    "address": {
+        "street": "Brandon Garden",
+        "city": "Lovebury",
+        "state": "Montana",
+        "zip": "81217"
+    },
+    "contact": {
+        "phone": "(627)385-0475",
+        "servicePhone": "800497053"
+    },
+    "birthday": "2024-19-02",
+    "ip": "109.125.15.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea music heart safe. Various cold or often themselves baby save.",
+        "bio": "Low plant strong begin. Bad happen side tend pay. Us trial factor book cover along so.\nNeed exist for let along situation similar. Computer social news back."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
