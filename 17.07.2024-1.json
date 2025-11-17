@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Wilson",
+    "age": 48,
+    "address": {
+        "street": "Bonnie Square",
+        "city": "Castillohaven",
+        "state": "Idaho",
+        "zip": "54642"
+    },
+    "contact": {
+        "phone": "+1-406-647-1094",
+        "servicePhone": "800300765"
+    },
+    "birthday": "1977-10-06",
+    "ip": "1.92.195.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject short step far should half no. Break compare still rate let.\nChange amount world agree describe health century upon.",
+        "bio": "Difficult social word consider be television. Small only toward store share discussion late Mrs. Space place woman."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
