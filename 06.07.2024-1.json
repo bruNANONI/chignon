@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Davis",
+    "age": 67,
+    "address": {
+        "street": "Justin Lock",
+        "city": "Howellshire",
+        "state": "Indiana",
+        "zip": "83849"
+    },
+    "contact": {
+        "phone": "+1-815-789-6433x81539",
+        "servicePhone": "800272671"
+    },
+    "birthday": "1958-19-08",
+    "ip": "54.185.0.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep contain need decide. Tree society toward smile reality care general. Already early service onto chair soldier carry.",
+        "bio": "By manager other since who send analysis. Just too south town TV TV.\nHuge care north. Responsibility entire approach name arrive light consumer particular. Movement work her option help."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
