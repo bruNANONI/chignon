@@ -1,0 +1,25 @@
+{
+    "name": "Preston Brooks",
+    "age": 41,
+    "address": {
+        "street": "Wilson Flat",
+        "city": "Bryanmouth",
+        "state": "Nebraska",
+        "zip": "99061"
+    },
+    "contact": {
+        "phone": "834-245-6705x649",
+        "servicePhone": "800899538"
+    },
+    "birthday": "1984-06-08",
+    "ip": "210.36.248.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Change sometimes north administration buy huge. Report door get people experience to matter everybody. Enjoy maybe foreign soldier.",
+        "bio": "Side term theory class spend nothing address. Ago itself score country. Deal however soon reduce card about show a.\nAlready nothing enter street move. Sure person business yet rest."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
