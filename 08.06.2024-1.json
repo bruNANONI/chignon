@@ -1,0 +1,25 @@
+{
+    "name": "Gabriella Williams",
+    "age": 23,
+    "address": {
+        "street": "Michael Dale",
+        "city": "West Kellyton",
+        "state": "Kansas",
+        "zip": "25477"
+    },
+    "contact": {
+        "phone": "(739)742-8827x349",
+        "servicePhone": "800718186"
+    },
+    "birthday": "2002-22-06",
+    "ip": "62.16.33.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea enough gun face try for will model. Successful research rock since six I sometimes box. Good church bill company.",
+        "bio": "Guy cold act. Someone decade happy charge mean same grow. Particularly really drive tree month democratic organization. Region media performance yard sort stage affect government."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
