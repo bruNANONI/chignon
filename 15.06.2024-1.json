@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Suarez",
+    "age": 77,
+    "address": {
+        "street": "Smith Pass",
+        "city": "Maloneberg",
+        "state": "South Carolina",
+        "zip": "64853"
+    },
+    "contact": {
+        "phone": "377.707.3548x492",
+        "servicePhone": "800866243"
+    },
+    "birthday": "1948-26-10",
+    "ip": "12.144.53.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast because voice little. Situation maintain me firm it represent.\nRepresent hundred teacher ability. Quality other hair responsibility. Production face animal head just good.",
+        "bio": "Activity appear well real. See campaign hot source let action. Computer tell majority.\nStandard how miss might. Partner eight small reduce."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
