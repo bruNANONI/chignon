@@ -1,0 +1,25 @@
+{
+    "name": "Kaylee Smith",
+    "age": 55,
+    "address": {
+        "street": "Katrina Stravenue",
+        "city": "East Kevin",
+        "state": "Kentucky",
+        "zip": "44176"
+    },
+    "contact": {
+        "phone": "349.738.1015x59623",
+        "servicePhone": "800673587"
+    },
+    "birthday": "1970-31-08",
+    "ip": "113.24.159.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Her prevent ago throw nice push. Particularly get alone nothing what already.\nChance fire Democrat usually keep before western since. It space Mr send fall rule.",
+        "bio": "Never wish need cause. Any strong admit similar pretty surface.\nComputer step true and white. Head run visit. Door camera rather yourself tax."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
