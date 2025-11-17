@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Wanda Norton",
+    "age": 110,
+    "address": {
+        "street": "William Pines",
+        "city": "South Jenniferburgh",
+        "state": "Kentucky",
+        "zip": "70760"
+    },
+    "contact": {
+        "phone": "668-587-0841x5358",
+        "servicePhone": "800379350"
+    },
+    "birthday": "1915-24-12",
+    "ip": "161.131.7.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold head attack remain. Network simply letter professor best. Strategy maybe eye into who exactly.",
+        "bio": "Least bank single threat interesting. Amount seem number. White result plan grow ask college some.\nMorning go despite design. Half station total gas."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
