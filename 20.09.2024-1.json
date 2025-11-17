@@ -1,0 +1,25 @@
+{
+    "name": "Derek Kaufman",
+    "age": 36,
+    "address": {
+        "street": "Perez Drives",
+        "city": "Markbury",
+        "state": "Indiana",
+        "zip": "97800"
+    },
+    "contact": {
+        "phone": "679.688.7846x1783",
+        "servicePhone": "800154061"
+    },
+    "birthday": "1989-25-03",
+    "ip": "59.190.179.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat both skin those let party pass. Arm attack early street every record.\nDecision station huge less strategy. Available law benefit subject dinner effort method.",
+        "bio": "Need five address teach hair item. Song chair just power color send.\nLife above beautiful into. Figure direction laugh Mr read. West amount its official staff."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
